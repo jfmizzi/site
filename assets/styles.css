@@ -3,6 +3,7 @@
 	scrollbar-gutter: stable both-edges;
 	--width: 50%;
 	--font: 'Helvetica', 'Arial', sans-serif;
+	-webkit-tap-highlight-color: transparent;
 }
 
 * {
@@ -359,6 +360,16 @@ a:hover::after, a:focus-visible::after, nav a[aria-current]::after,
     html.menu-open {
 		overflow: hidden;
     }
+}
+
+@media (hover: none) {
+	a::after, .project-card h3::after, .project-card span::after, .button::before {
+		display: none;
+	}
+	
+	nav a[aria-current]::after {
+		display: block;
+	}
 }
 
 @media (prefers-reduced-motion: no-preference) {
